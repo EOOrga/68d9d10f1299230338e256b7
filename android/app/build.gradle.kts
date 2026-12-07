@@ -30,7 +30,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.emeralevalfleury.operations"
+        applicationId = "com.emeralfleury.chdid"
         minSdk = flutter.minSdkVersion
         targetSdk = flutter.targetSdkVersion
         versionCode = flutter.versionCode
